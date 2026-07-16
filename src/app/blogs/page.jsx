@@ -59,7 +59,7 @@ const BlogsPage = () => {
                 {
                     blogs.map(blog => <div key={blog.id} className="border rounded-xl p-4 text-center">
                         <h3 className="text-3xl font-bold ">{blog.title}</h3>
-                        <Link href="/">Show Details</Link>
+                        <Link href={`/blogs/${blog.id}`}>Show Details</Link>
                     </div>)
                 }
             </div>
