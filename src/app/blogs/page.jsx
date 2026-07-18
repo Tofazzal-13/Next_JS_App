@@ -1,6 +1,10 @@
+import { Geist } from "next/font/google";
 import Link from "next/link";
 
-
+const geist = Geist({
+    weight: "400",
+    subsets: ["latin"]
+})
 const BlogsPage = () => {
     const blogs = [
         {
@@ -53,7 +57,7 @@ const BlogsPage = () => {
         }
     ];
     return (
-        <div>
+        <div className={geist.className}>
             <h3>This is blogs page</h3>
             <div className="flex justify-between ">
                 {
