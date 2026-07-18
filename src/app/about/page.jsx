@@ -1,6 +1,7 @@
 import Image from "next/image";
 import best from "../../assets/images/best.jpg"
 
+
 const AboutPage = () => {
     return (
         <div>
